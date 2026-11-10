@@ -4,6 +4,12 @@ I build agent tooling in Seattle. I run agentic tooling all day at Peek Technolo
 
 Each repo started from a failure I counted.
 
+Install any of the skills from one Claude Code marketplace, [claude-harness](https://github.com/robertmnyborg/claude-harness):
+
+```
+/plugin marketplace add robertmnyborg/claude-harness
+```
+
 | Repo | What it does | The number behind it |
 |---|---|---|
 | [claude-guardrails](https://github.com/robertmnyborg/claude-guardrails) | Hooks that enforce rules a CLAUDE.md file can't | Chained `sleep` calls fell from 138 a week to 1 after a 10-line hook |
